@@ -1,0 +1,118 @@
+export const farmers = [
+  {
+    id: 1,
+    name: 'John Mwangi',
+    phone: '+254 712 345 678',
+    email: 'john.mwangi@email.com',
+    ward: 'Bunyala',
+    subcounty: 'Bunyala',
+    farmSize: '5 acres',
+    valueChains: ['Maize', 'Beans'],
+    registrationDate: '2024-01-15',
+    status: 'active',
+    profileImage: '👨‍🌾',
+  },
+  {
+    id: 2,
+    name: 'Mary Kipchoge',
+    phone: '+254 745 123 456',
+    email: 'mary.kipchoge@email.com',
+    ward: 'Nanguba',
+    subcounty: 'Nanguba',
+    farmSize: '8 acres',
+    valueChains: ['Sugarcane', 'Maize', 'Rice'],
+    registrationDate: '2024-02-10',
+    status: 'active',
+    profileImage: '👩‍🌾',
+  },
+  {
+    id: 3,
+    name: 'Samuel Omondi',
+    phone: '+254 723 456 789',
+    email: 'samuel.omondi@email.com',
+    ward: 'Teso North',
+    subcounty: 'Teso North',
+    farmSize: '12 acres',
+    valueChains: ['Millet', 'Sorghum', 'Beans', 'Maize'],
+    registrationDate: '2024-01-20',
+    status: 'active',
+    profileImage: '👨‍🌾',
+  },
+  {
+    id: 4,
+    name: 'Grace Muthoni',
+    phone: '+254 734 567 890',
+    email: 'grace.muthoni@email.com',
+    ward: 'Teso South',
+    subcounty: 'Teso South',
+    farmSize: '6 acres',
+    valueChains: ['Groundnuts', 'Beans'],
+    registrationDate: '2024-03-05',
+    status: 'active',
+    profileImage: '👩‍🌾',
+  },
+  {
+    id: 5,
+    name: 'Peter Kiplagat',
+    phone: '+254 756 789 012',
+    email: 'peter.kiplagat@email.com',
+    ward: 'Bunyala',
+    subcounty: 'Bunyala',
+    farmSize: '10 acres',
+    valueChains: ['Cotton', 'Maize'],
+    registrationDate: '2024-02-28',
+    status: 'active',
+    profileImage: '👨‍🌾',
+  },
+  {
+    id: 6,
+    name: 'Amina Hassan',
+    phone: '+254 767 890 123',
+    email: 'amina.hassan@email.com',
+    ward: 'Nanguba',
+    subcounty: 'Nanguba',
+    farmSize: '4 acres',
+    valueChains: ['Rice'],
+    registrationDate: '2024-01-30',
+    status: 'active',
+    profileImage: '👩‍🌾',
+  },
+  {
+    id: 7,
+    name: 'Daniel Kipkemoi',
+    phone: '+254 778 901 234',
+    email: 'daniel.kipkemoi@email.com',
+    ward: 'Teso North',
+    subcounty: 'Teso North',
+    farmSize: '7 acres',
+    valueChains: ['Millet', 'Beans'],
+    registrationDate: '2024-02-15',
+    status: 'active',
+    profileImage: '👨‍🌾',
+  },
+  {
+    id: 8,
+    name: 'Josephine Ochieng',
+    phone: '+254 789 012 345',
+    email: 'josephine.ochieng@email.com',
+    ward: 'Teso South',
+    subcounty: 'Teso South',
+    farmSize: '9 acres',
+    valueChains: ['Groundnuts', 'Maize', 'Beans'],
+    registrationDate: '2024-03-01',
+    status: 'active',
+    profileImage: '👩‍🌾',
+  },
+];
+
+export const getFarmersByWard = (ward) => {
+  return farmers.filter(farmer => farmer.ward === ward);
+};
+
+export const getFarmerById = (id) => {
+  return farmers.find(farmer => farmer.id === id);
+};
+
+export const getFarmersByValueChain = (valueChain) => {
+  return farmers.filter(farmer => farmer.valueChains.includes(valueChain));
+};
